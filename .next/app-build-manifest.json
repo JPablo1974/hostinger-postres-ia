@@ -1,0 +1,43 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-9dc96a0df2583446.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-3981a3d1f3561bd8.js",
+      "static/chunks/main-app-775910d66896a30d.js",
+      "static/chunks/app/_not-found/page-538ef0b8434496ca.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-9dc96a0df2583446.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-3981a3d1f3561bd8.js",
+      "static/chunks/main-app-775910d66896a30d.js",
+      "static/css/2f1020c97dbba58a.css",
+      "static/chunks/app/layout-fad93481e642b16b.js"
+    ],
+    "/recetas/[id]/page": [
+      "static/chunks/webpack-9dc96a0df2583446.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-3981a3d1f3561bd8.js",
+      "static/chunks/main-app-775910d66896a30d.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/recetas/[id]/page-78c2efa27dd271a4.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-9dc96a0df2583446.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-3981a3d1f3561bd8.js",
+      "static/chunks/main-app-775910d66896a30d.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/page-822c2bc631a8fa25.js"
+    ],
+    "/recetas/page": [
+      "static/chunks/webpack-9dc96a0df2583446.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-3981a3d1f3561bd8.js",
+      "static/chunks/main-app-775910d66896a30d.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/recetas/page-e2b45332309cd050.js"
+    ]
+  }
+}
